@@ -10,6 +10,7 @@ import orderRoutes from './routes/orderRoutes.js';
 import uploadRoutes from './routes/uploadRoutes.js';
 import shippingRoutes from './routes/shipping.routes.js';
 import hotSaleRoutes from './routes/hotSale.routes.js';
+import heroSlideRoutes from './routes/heroSlide.routes.js';
 
 connectDB();
 
@@ -24,6 +25,7 @@ app.use('/api/orders', orderRoutes);
 app.use('/api/upload', uploadRoutes);
 app.use('/api/shipping', shippingRoutes);
 app.use('/api/hotsale', hotSaleRoutes);
+app.use('/api/heroslides', heroSlideRoutes);
 
 app.get('/', (_req, res) => {
   res.json({ message: '🛍️ Garments eCommerce API is running' });
